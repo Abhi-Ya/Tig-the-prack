@@ -1,2 +1,2 @@
 # Tig-the-prack
-Exercise tracker and planner personalize for users
+Exercise tracker and planner personalize for users version 2
